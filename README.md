@@ -78,7 +78,7 @@ Answers to some frequently asked questions can be found in issues or
 
 * see [Qt 5](https://qt-project.org/)
 * see [Tesseract](https://github.com/tesseract-ocr/tesseract/)
-* see [Leptonica](https://leptonica.com/)
+* see [Leptonica](https://leptonica.org/)
 * several online translation services
 
 ## Build from source
